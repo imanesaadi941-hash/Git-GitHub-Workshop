@@ -1,4 +1,5 @@
-# Git & GitHub Hands-On Workshop (02/12/2026)
+# Git & GitHub Hands-On Workshop (02/12/2026) 
+## My first GitHub workshop modification - Imane Saadi.
 
 Welcome to the practical Git & GitHub workshop. By the end of this session, you will know how to configure Git, sync repositories between your machine and GitHub, manage branches, resolve merge conflicts, and open Pull Requests.
 
